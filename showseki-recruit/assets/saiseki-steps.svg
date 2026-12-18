@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 600 150" width="600" height="150" role="img" aria-label="山の岩を掘り、機械で砕き、大きさごとに分けると砕石になる流れのイラスト" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<filter id="hand" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="5" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -0.325 0.1725" result="lt"/>
+<feComposite in="lt" in2="SourceAlpha" operator="in" result="lt2"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="1" seed="11" result="m"/>
+<feColorMatrix in="m" type="matrix" values="0 0 0 0 0.1  0 0 0 0 0.15  0 0 0 0 0.25  0 0 0 -0.325 0.165" result="dk"/>
+<feComposite in="dk" in2="SourceAlpha" operator="in" result="dk2"/>
+<feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="lt2"/><feMergeNode in="dk2"/></feMerge>
+</filter>
+<linearGradient id="gRock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ECE6DC"/><stop offset="1" stop-color="#CFC6B6"/></linearGradient>
+<linearGradient id="gMtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A9D9C2"/><stop offset="1" stop-color="#7DC3A6"/></linearGradient>
+<pattern id="pGravel" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#8E8576" opacity=".5"/><circle cx="4.5" cy="4.5" r=".9" fill="#FFFFFF" opacity=".7"/></pattern>
+</defs>
+
+<g filter="url(#hand)" transform="translate(4 -14)">
+<path d="M28 140 C50 80 82 50 112 48 C142 46 170 84 192 140Z" fill="url(#gMtn)"/>
+<path d="M78 140 L84 98 L104 80 L128 78 L150 96 L160 140Z" fill="url(#gRock)"/>
+<path d="M88 106 L152 106 L154 111 L88 111Z" fill="#BFB4A2"/>
+<path d="M104 84 l-4 12 M134 88 l3 12 M118 116 l-4 12" stroke="#A2978A" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="24" y="137" width="172" height="7" rx="3.5" fill="#94CF86"/>
+</g>
+
+<g fill="none" stroke="#005EAE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M190 76 h20"/><path d="M204 68 l8 8 l-8 8"/>
+<path d="M390 76 h20"/><path d="M404 68 l8 8 l-8 8"/>
+</g>
+
+<g transform="translate(-18 -14)">
+<g filter="url(#hand)">
+<path d="M270 54 L370 54 L352 94 L288 94Z" fill="#7D8796"/>
+<path d="M282 56 q10 -14 22 -8 q10 -10 22 -2 q12 -6 18 8Z" fill="url(#gRock)"/>
+<rect x="288" y="94" width="64" height="46" rx="4" fill="#E4ECF6"/>
+<rect x="352" y="94" width="14" height="46" fill="#B9CBE2"/>
+<rect x="300" y="104" width="40" height="18" rx="3" fill="#7FB8F0"/>
+<rect x="288" y="94" width="78" height="6" fill="#F7A23B"/>
+<rect x="276" y="137" width="104" height="7" rx="3.5" fill="#C9BFAF"/>
+</g>
+<g fill="#CFC6B6">
+<circle cx="306" cy="146" r="4"><animate attributeName="cy" values="140;156" dur="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="0.8s" repeatCount="indefinite"/></circle>
+<circle cx="326" cy="146" r="3"><animate attributeName="cy" values="140;156" dur="0.8s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="0.8s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="342" cy="146" r="2.5"><animate attributeName="cy" values="140;156" dur="0.8s" begin="0.55s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="0.8s" begin="0.55s" repeatCount="indefinite"/></circle>
+</g>
+</g>
+
+<g filter="url(#hand)" transform="translate(-33 -14)">
+<g fill="url(#gRock)" stroke="#BFB4A2" stroke-width="1">
+<path d="M444 136 l6 -16 l16 -4 l8 14 l-6 8z"/><path d="M466 138 l4 -12 l14 -2 l6 10 l-4 6z"/><path d="M452 118 l8 -12 l14 2 l2 10 l-10 6z"/>
+</g>
+<path d="M506 140 q14 -26 30 -26 q16 0 30 26z" fill="url(#gRock)"/><path d="M506 140 q14 -26 30 -26 q16 0 30 26z" fill="url(#pGravel)"/>
+<path d="M578 140 q12 -16 24 -16 q12 0 24 16z" fill="#DCD4C6"/><path d="M578 140 q12 -16 24 -16 q12 0 24 16z" fill="url(#pGravel)" opacity=".6"/>
+<rect x="436" y="137" width="194" height="7" rx="3.5" fill="#C9BFAF"/>
+</g>
+</svg>

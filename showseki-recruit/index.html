@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>採用情報｜株式会社昭和石材工業所</title>
+<meta name="description" content="創業80年以上。東京のまちを、石で支えてきた昭和石材工業所の採用サイトです。未経験から手に職をつけたい若手の方を募集しています。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Poppins:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  // JS が動くときだけローディング画面を出す（JS が無効でもページは見られるように）
+  document.documentElement.classList.add('js');
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('reduced-motion');
+  }
+</script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <img class="loader__illust" src="assets/loading-excavator.svg" width="400" height="300" alt="">
+    <div class="loader__status">
+      <span class="loader__label">LOADING</span>
+      <span class="loader__bar"><span class="loader__bar-fill" id="loader-bar"></span></span>
+    </div>
+  </div>
+</div>
+
+<header class="header" id="header">
+  <div class="header__inner">
+    <a class="header__brand" href="#top">
+      <img class="header__logo" src="assets/logo.png" width="1000" height="118" alt="株式会社昭和石材工業所">
+      <span class="header__site">採用サイト</span>
+    </a>
+
+    <button class="header__toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="global-nav">
+      <span class="header__toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="visually-hidden" id="menu-toggle-label">メニューを開く</span>
+    </button>
+
+    <nav class="nav" id="global-nav" aria-label="メインメニュー">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#message">メッセージ</a></li>
+        <li><a class="nav__link" href="#work">仕事紹介</a></li>
+        <li><a class="nav__link" href="#voice">先輩の声</a></li>
+        <li><a class="nav__link" href="#benefit">福利厚生・制度</a></li>
+        <li><a class="nav__link" href="#numbers">働く環境</a></li>
+        <li><a class="nav__link" href="#visit">職場見学</a></li>
+        <li class="nav__item-cta">
+          <a class="btn-recruit" href="recruit.html">募集要項<svg class="icon-external" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5 L11.5 4.5"/><path d="M5.5 4.5 H11.5 V10.5"/></svg><span class="visually-hidden">（別ページ）</span></a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="fv" id="fv" aria-labelledby="fv-title">
+    <div class="fv__copy">
+      <h1 class="fv__title" id="fv-title">
+        <span class="fv__title-line">まちの土台を、</span>
+        <span class="fv__title-line">つくろう</span>
+      </h1>
+    </div>
+    <div class="fv__illust">
+      <img class="fv__illust-img" src="assets/fv-town.svg" width="1280" height="900" alt="">
+    </div>
+  </section>
+
+  <section class="section message" id="message" aria-labelledby="message-title">
+    <div class="section__inner">
+      <h2 class="message__title reveal" id="message-title">
+        <span class="nowrap">毎日通るあの道も、</span><br>
+        <span class="nowrap">実は石でできている。</span>
+      </h2>
+
+      <div class="message__text">
+        <p class="message__body reveal">道路、ビル、線路。まちのいたるところに、わたしたちが加工した石が使われています。</p>
+        <p class="message__body reveal">昭和石材は、1943年の創業以来、<br class="sp-br"><strong>砕石（さいせき）</strong>を通して東京のまちづくりを支えてきました。</p>
+        <p class="message__body reveal">わたしたちがつくるのは、建物そのものではなく、その「材料」です。この材料がなければ、新しい道路も建物もつくれません。</p>
+        <p class="message__body reveal">目立たないけれど、絶対になくてはならない。まちのあたりまえをつくる仕事を、わたしたちと一緒にしませんか。</p>
+      </div>
+
+      <aside class="saiseki reveal" aria-labelledby="saiseki-title">
+        <h3 class="saiseki__title" id="saiseki-title">砕石ってなに？</h3>
+        <p class="saiseki__text">山から掘り出した岩石を機械で砕いて、土木建築用に加工したもの。</p>
+        <figure class="saiseki__figure">
+          <img src="assets/saiseki-steps.svg" width="600" height="150" alt="" loading="lazy">
+          <ol class="saiseki__steps">
+            <li>① 山の岩を掘る</li>
+            <li>② 機械で砕く</li>
+            <li><span class="nowrap">③ 大きさごとに</span><span class="nowrap">分ける</span></li>
+          </ol>
+        </figure>
+      </aside>
+
+      <h3 class="uses__heading reveal">どこに使われている？</h3>
+      <ul class="use-cards">
+        <li class="use-card reveal">
+          <span class="use-card__no">No.<b>01</b></span>
+          <span class="use-card__tag" aria-hidden="true">Railway</span>
+          <div class="use-card__visual">
+            <img src="assets/use-railway.svg" width="200" height="190" alt="" loading="lazy">
+          </div>
+          <h4 class="use-card__title">線路の石</h4>
+          <p class="use-card__text">線路の下に敷きつめて、電車の重さやゆれを受けとめます。</p>
+        </li>
+        <li class="use-card reveal">
+          <span class="use-card__no">No.<b>02</b></span>
+          <span class="use-card__tag" aria-hidden="true">River</span>
+          <div class="use-card__visual">
+            <img src="assets/use-river.svg" width="200" height="190" alt="" loading="lazy">
+          </div>
+          <h4 class="use-card__title">川岸の石</h4>
+          <p class="use-card__text">川岸がけずられたり、くずれたりしないように守ります。</p>
+        </li>
+        <li class="use-card reveal">
+          <span class="use-card__no">No.<b>03</b></span>
+          <span class="use-card__tag" aria-hidden="true">Building</span>
+          <div class="use-card__visual">
+            <img src="assets/use-building.svg" width="200" height="190" alt="" loading="lazy">
+          </div>
+          <h4 class="use-card__title"><span class="nowrap">コンクリート</span><span class="nowrap">建造物</span></h4>
+          <p class="use-card__text">ビルや橋のコンクリートに、砂利や砂として混ぜて使います。</p>
+        </li>
+        <li class="use-card reveal">
+          <span class="use-card__no">No.<b>04</b></span>
+          <span class="use-card__tag" aria-hidden="true">Road</span>
+          <div class="use-card__visual">
+            <img src="assets/use-road.svg" width="200" height="190" alt="" loading="lazy">
+          </div>
+          <h4 class="use-card__title">道路</h4>
+          <p class="use-card__text">道路の土台や、表面のアスファルトの材料になります。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="work-illust">
+    <img src="assets/work-process.svg" width="860" height="320" alt="山の岩を重機で砕き、ダンプで工場へ運び、機械で砕いて砂利の山にしていく様子のイラスト" decoding="async">
+  </div>
+
+  <section class="section work" id="work" aria-labelledby="work-title">
+    <div class="section__inner">
+      <div class="section-head reveal">
+        <h2 class="section-title" id="work-title">仕事を知る</h2>
+        <p class="section-label section-label--outline" aria-hidden="true">WORK</p>
+      </div>
+      <p class="work__lead reveal">石の採掘から製品になるまでを、3つの工場で分担しています。</p>
+
+      <div class="factories">
+
+        <article class="factory reveal" id="factory-irikawa" aria-labelledby="factory-irikawa-name">
+          <div class="factory__photo factory__photo--slides">
+            <figure class="factory__pic">
+              <img src="img/irikawa-plant.jpg" width="1200" height="900" alt="山あいに建つ入川工場のプラント。大きなタンクとベルトコンベヤが並ぶ" loading="lazy">
+              <figcaption class="factory__pic-label">プラント</figcaption>
+            </figure>
+            <figure class="factory__pic">
+              <img src="img/irikawa-quarry.jpg" width="1200" height="900" alt="採掘場で、大きなショベルカーが砕いた岩を運んでいる" loading="lazy">
+              <figcaption class="factory__pic-label">採掘場</figcaption>
+            </figure>
+          </div>
+          <div class="factory__body">
+            <p class="factory__meta"><span class="factory__num">01</span><span aria-hidden="true"> / </span>奥多摩町</p>
+            <h3 class="factory__name" id="factory-irikawa-name">入川工場</h3>
+            <p class="factory__desc">山から岩を掘り出し、砕いて、道路やコンクリートの材料になる砂利や砂をつくる巨大工場です。</p>
+
+            <div class="factory__stat">
+              <div class="factory__stat-main">
+                <p class="factory__stat-label">採掘面積</p>
+                <p class="factory__stat-value">130<span class="factory__stat-unit">万m²</span></p>
+              </div>
+              <p class="factory__stat-note"><span class="factory__stat-note-sm">体育館</span><br>約<span class="factory__stat-note-num">1300</span>個分！</p>
+            </div>
+
+            <p class="factory__job">
+              <span class="factory__job-label">ここでの仕事</span>
+              <span class="factory__job-text">重機で岩を運ぶ、プラントの運転など</span>
+            </p>
+          </div>
+        </article>
+
+        <article class="factory reveal" id="factory-shinmachi" aria-labelledby="factory-shinmachi-name">
+          <div class="factory__photo factory__photo--slides">
+            <figure class="factory__pic">
+              <img src="img/shinmachi-plant.jpg" width="1181" height="787" alt="新町建材工場のプラント。ベルトコンベヤと集塵装置の前にホイールローダーが止まっている" loading="lazy">
+              <figcaption class="factory__pic-label">プラント</figcaption>
+            </figure>
+            <figure class="factory__pic">
+              <img src="img/shinmachi-yard.jpg" width="310" height="204" alt="広いストックヤードに、砂利の山がいくつも並んでいる" loading="lazy">
+              <figcaption class="factory__pic-label">ストックヤード</figcaption>
+            </figure>
+          </div>
+          <div class="factory__body">
+            <p class="factory__meta"><span class="factory__num">02</span><span aria-hidden="true"> / </span>青梅市</p>
+            <h3 class="factory__name" id="factory-shinmachi-name">新町建材工場</h3>
+            <p class="factory__desc">道路や建物の土台となる砂利をつくり、保管している工場です。</p>
+
+            <p class="factory__desc">古い道路や建物を壊したときに出るコンクリートを砕いて、もう一度使える石に生まれ変わらせる<strong>リサイクル</strong>も行います。</p>
+
+            <p class="factory__job">
+              <span class="factory__job-label">ここでの仕事</span>
+              <span class="factory__job-text">重機での積み込み、ストック管理など</span>
+            </p>
+          </div>
+        </article>
+
+        <article class="factory reveal" id="factory-ome" aria-labelledby="factory-ome-name">
+          <div class="factory__photo factory__photo--slides">
+            <figure class="factory__pic">
+              <img src="img/ome-plant.jpg" width="740" height="280" alt="青梅合材工場のプラント。オレンジ色の鉄骨に、番号のついた銀色のタンクが4本並ぶ" loading="lazy">
+              <figcaption class="factory__pic-label">プラント</figcaption>
+            </figure>
+            <figure class="factory__pic">
+              <img src="img/ome-quality.jpg" width="866" height="487" alt="試験室で、社員が石の粒をはかりにのせて品質を調べている" loading="lazy">
+              <figcaption class="factory__pic-label">品質管理</figcaption>
+            </figure>
+          </div>
+          <div class="factory__body">
+            <p class="factory__meta"><span class="factory__num">03</span><span aria-hidden="true"> / </span>青梅市</p>
+            <h3 class="factory__name" id="factory-ome-name">青梅合材工場</h3>
+            <p class="factory__desc">道路の表面に敷くアスファルト合材や、古いアスファルトを再利用した合材を製造する工場です。砕石や合材の品質の確認も行います。</p>
+
+            <button type="button" class="info-btn" data-modal-open="gouzai-modal" aria-haspopup="dialog">
+              <span class="info-btn__icon" aria-hidden="true">?</span>合材ってなに？
+            </button>
+
+            <p class="factory__job">
+              <span class="factory__job-label">ここでの仕事</span>
+              <span class="factory__job-text">プラントの操作、品質の確認など</span>
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section safety" id="safety" aria-labelledby="safety-title">
+    <div class="section__inner">
+      <div class="safety__card reveal">
+        <svg class="safety__deco safety__deco--helmet" aria-hidden="true" viewBox="0 0 200 140">
+          <path d="M30 104 C30 52 62 22 100 22 C138 22 170 52 170 104 Z" fill="currentColor"/>
+          <rect x="8" y="100" width="184" height="18" rx="9" fill="currentColor"/>
+          <path d="M86 24 H114 V70 C114 74 86 74 86 70 Z" fill="#fff" opacity=".55"/>
+        </svg>
+        <svg class="safety__deco safety__deco--cone" aria-hidden="true" viewBox="0 0 120 150">
+          <path d="M48 10 H72 L100 128 H20 Z" fill="currentColor"/>
+          <path d="M40 46 H80 L86 70 H34 Z M29 92 H91 L96 112 H24 Z" fill="#fff" opacity=".6"/>
+          <rect x="4" y="126" width="112" height="16" rx="5" fill="currentColor"/>
+        </svg>
+        <div class="safety__content">
+          <h2 class="safety__title" id="safety-title">安全が、いちばんの仕事です</h2>
+          <p class="safety__text">昭和石材では、社員の皆さんの安全を第一に考え、事故防止に努めています。</p>
+          <ul class="safety__list">
+            <li>KY活動（危険予知活動）で、作業前に危険をみんなで共有</li>
+            <li>作業服やヘルメットは、すべて会社から貸与</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section voice" id="voice" aria-labelledby="voice-title">
+    <div class="section__inner">
+      <div class="voice-hero">
+        <div class="voice-hero__deco" aria-hidden="true">
+          <svg class="voice-deco voice-deco--wave1" viewBox="0 0 80 24"><path d="M4 14 q9 -14 18 0 t18 0 t18 0 t18 0" fill="none" stroke="#E59A1A" stroke-width="5" stroke-linecap="round"/></svg>
+          <svg class="voice-deco voice-deco--wave2" viewBox="0 0 80 24"><path d="M4 14 q9 -14 18 0 t18 0 t18 0 t18 0" fill="none" stroke="#005EAE" stroke-width="5" stroke-linecap="round"/></svg>
+          <svg class="voice-deco voice-deco--circle" viewBox="0 0 30 30"><circle cx="15" cy="15" r="11" fill="none" stroke="#005EAE" stroke-width="4"/></svg>
+          <svg class="voice-deco voice-deco--diamond" viewBox="0 0 30 30"><rect x="7" y="7" width="16" height="16" transform="rotate(45 15 15)" fill="none" stroke="#E59A1A" stroke-width="4"/></svg>
+          <svg class="voice-deco voice-deco--triangle" viewBox="0 0 30 30"><path d="M15 5 L26 24 H4 Z" fill="none" stroke="#005EAE" stroke-width="4" stroke-linejoin="round"/></svg>
+          <svg class="voice-deco voice-deco--dot" viewBox="0 0 30 30"><circle cx="15" cy="15" r="9" fill="#E59A1A"/></svg>
+        </div>
+        <ul class="voice-hero__photos">
+          <li class="voice-hero__photo" style="--i: 0">
+            <div class="voice-hero__frame"><img src="img/voice-operator.jpg" width="960" height="640" alt="砂利の山の前で、ヘルメットをかぶった社員が腕を組んで笑っている" loading="lazy"></div>
+          </li>
+          <li class="voice-hero__photo" style="--i: 1">
+            <div class="voice-hero__frame"><img src="img/voice-irikawa-staff.jpg" width="960" height="640" alt="大きなホイールローダーのタイヤに手をかけて、社員が笑顔を見せている" loading="lazy"></div>
+          </li>
+          <li class="voice-hero__photo" style="--i: 2">
+            <div class="voice-hero__frame"><img src="img/voice-control-room.jpg" width="960" height="640" alt="制御室で、社員がいくつものモニターを見ながらプラントを操作している" loading="lazy"></div>
+          </li>
+          <li class="voice-hero__photo" style="--i: 3">
+            <div class="voice-hero__frame"><img src="img/voice-panel.jpg" width="960" height="640" alt="社員が、ボタンやメーターが並ぶ操作盤のスイッチに手をのばしている" loading="lazy"></div>
+          </li>
+        </ul>
+        <div class="section-head voice-hero__head">
+          <h2 class="section-title" id="voice-title">先輩たちの声</h2>
+          <p class="section-label section-label--outline" aria-hidden="true">VOICE</p>
+          <p class="voice__lead">入社1〜5年目の若手社員に<br class="sp-br">アンケートをとりました。</p>
+        </div>
+      </div>
+      
+      <div class="voice__grid">
+
+        <article class="voice-q reveal" aria-labelledby="voice-q1">
+          <h3 class="voice-q__title" id="voice-q1"><span class="voice-q__mark" aria-hidden="true">Q.</span>入社前の知識は？</h3>
+          <figure class="voice-chart" style="--pct: 70">
+            <div class="voice-chart__pie" role="img" aria-label="普通科出身・知識ゼロが70%、工業系で少し学んだが30%">
+              <p class="voice-chart__center" aria-hidden="true"><span class="voice-chart__center-label">知識ゼロから</span><span class="voice-chart__center-value">70<small>%</small></span></p>
+            </div>
+            <figcaption>
+              <ul class="voice-chart__legend">
+                <li class="voice-chart__item voice-chart__item--main">普通科出身・知識ゼロ<b>70%</b></li>
+                <li class="voice-chart__item voice-chart__item--sub">工業系の学校で少し学んだ<b>30%</b></li>
+              </ul>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="voice-q reveal" aria-labelledby="voice-q2">
+          <h3 class="voice-q__title" id="voice-q2"><span class="voice-q__mark" aria-hidden="true">Q.</span>入社の決め手は？</h3>
+          <ul class="voice-talks">
+            <li class="voice-talk">
+              <img class="voice-talk__avatar" src="assets/avatar-4.svg" width="120" height="120" alt="">
+              <div class="voice-talk__body">
+                <p class="voice-talk__bubble">昔からあこがれていた重機を扱う仕事ができること。</p>
+                <p class="voice-talk__meta">2023年入社／入川工場勤務</p>
+              </div>
+            </li>
+            <li class="voice-talk voice-talk--right">
+              <img class="voice-talk__avatar" src="assets/avatar-3.svg" width="120" height="120" alt="">
+              <div class="voice-talk__body">
+                <p class="voice-talk__bubble">働きながら、パワーショベルやブルドーザーなどの資格が取れること。</p>
+                <p class="voice-talk__meta">2023年入社／入川工場勤務</p>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <article class="voice-q reveal" aria-labelledby="voice-q3">
+          <h3 class="voice-q__title" id="voice-q3"><span class="voice-q__mark" aria-hidden="true">Q.</span>どういうところに、やりがいを感じる？</h3>
+          <ul class="voice-talks">
+            <li class="voice-talk">
+              <img class="voice-talk__avatar" src="assets/avatar-2.svg" width="120" height="120" alt="">
+              <div class="voice-talk__body">
+                <p class="voice-talk__bubble">大きな重機を、自分の手で動かせるようになったとき。</p>
+                <p class="voice-talk__meta">2023年入社／新町建材工場勤務</p>
+              </div>
+            </li>
+            <li class="voice-talk voice-talk--right">
+              <img class="voice-talk__avatar" src="assets/avatar-1.svg" width="120" height="120" alt="">
+              <div class="voice-talk__body">
+                <p class="voice-talk__bubble">自分たちがつくった材料で、道路が作られるということ。</p>
+                <p class="voice-talk__meta">2022年入社／青梅合材工場勤務</p>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <article class="voice-q reveal" aria-labelledby="voice-q4">
+          <h3 class="voice-q__title" id="voice-q4"><span class="voice-q__mark" aria-hidden="true">Q.</span>入社してから知った、昭和石材の魅力は？</h3>
+          <ul class="voice-talks">
+            <li class="voice-talk">
+              <img class="voice-talk__avatar" src="assets/avatar-5.svg" width="120" height="120" alt="">
+              <div class="voice-talk__body">
+                <p class="voice-talk__bubble">わからないことは、先輩が一から教えてくれるところ。</p>
+                <p class="voice-talk__meta">2025年入社／青梅合材工場勤務</p>
+              </div>
+            </li>
+            <li class="voice-talk voice-talk--right">
+              <img class="voice-talk__avatar" src="assets/avatar-6.svg" width="120" height="120" alt="">
+              <div class="voice-talk__body">
+                <p class="voice-talk__bubble">計画的に休暇が取れてプライベートも充実させることができるところ。</p>
+                <p class="voice-talk__meta">2021年入社／新町建材工場勤務</p>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="photo-loop" aria-label="現場の写真">
+    <div class="photo-loop__track">
+      <ul class="photo-loop__list">
+        <li><img src="img/production-staff-1.jpg" width="960" height="640" alt="ホイールローダーの前で、ヘルメット姿の若手社員が笑顔で腕を組んでいる" decoding="async"></li>
+        <li><img src="img/operator-2.jpg" width="960" height="640" alt="構内を走るホイールローダー" decoding="async"></li>
+        <li><img src="img/plant-staff-1.jpg" width="480" height="640" alt="マスクと手袋をつけて、鉄板を切る作業をする社員" decoding="async"></li>
+        <li><img src="img/operator-4.jpg" width="960" height="640" alt="ダンプトラックとホイールローダーが並ぶ工場の構内" decoding="async"></li>
+      </ul>
+      <ul class="photo-loop__list" aria-hidden="true">
+        <li><img src="img/production-staff-1.jpg" width="960" height="640" alt="" decoding="async"></li>
+        <li><img src="img/operator-2.jpg" width="960" height="640" alt="" decoding="async"></li>
+        <li><img src="img/plant-staff-1.jpg" width="480" height="640" alt="" decoding="async"></li>
+        <li><img src="img/operator-4.jpg" width="960" height="640" alt="" decoding="async"></li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="section benefit" id="benefit" aria-labelledby="benefit-title">
+    <div class="section__inner">
+      <div class="section-head reveal">
+        <h2 class="section-title" id="benefit-title">福利厚生</h2>
+        <p class="section-label section-label--outline" aria-hidden="true">BENEFITS</p>
+        <p class="benefit__lead">スキルアップも、プライベートの充実も。<br>会社がサポートします！</p>
+      </div>
+
+      <ul class="benefit-grid reveal">
+        <li class="benefit-card">
+          <div class="benefit-card__head">
+            <h3 class="benefit-card__title">スキルアップ支援</h3>
+            <svg class="benefit-card__illust" aria-hidden="true" viewBox="0 0 96 96">
+              <path d="M12 30 C26 24 38 26 48 34 C58 26 70 24 84 30 V76 C70 70 58 72 48 80 C38 72 26 70 12 76 Z" fill="#D6E6F5" stroke="#005EAE" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M48 34 V80" stroke="#005EAE" stroke-width="3"/>
+              <path d="M22 42 C28 40 34 41 40 44 M22 52 C28 50 34 51 40 54 M56 44 C62 41 68 40 74 42 M56 54 C62 51 68 50 74 52" stroke="#005EAE" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+              <path d="M48 8 V18 M32 12 L37 20 M64 12 L59 20" stroke="#E59A1A" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="benefit-card__text">働きながら一生モノの資格や免許を取得できます。</p>
+          <ul class="benefit-card__tags">
+            <li>資格取得支援制度</li>
+            <li>無料eラーニング</li>
+            <li>役職別研修制度</li>
+          </ul>
+          <p class="benefit-card__sub"><span class="benefit-card__sub-label">取得できる資格の例</span><span class="benefit-card__sub-text">パワーショベル、ホイルローダー、ブルドーザー など</span></p>
+        </li>
+
+        <li class="benefit-card">
+          <div class="benefit-card__head">
+            <h3 class="benefit-card__title">頑張りを評価</h3>
+            <svg class="benefit-card__illust" aria-hidden="true" viewBox="0 0 96 96">
+              <path d="M30 26 H20 C20 40 26 44 32 44 M66 26 H76 C76 40 70 44 64 44" stroke="#E59A1A" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <path d="M30 18 H66 V38 C66 50 58 58 48 58 C38 58 30 50 30 38 Z" fill="#E59A1A"/>
+              <path d="M48 26 l3.2 6.4 7 1 -5.1 5 1.2 7 -6.3-3.3 -6.3 3.3 1.2-7 -5.1-5 7-1z" fill="#fff"/>
+              <path d="M44 58 H52 V70 H44 Z" fill="#005EAE"/>
+              <rect x="30" y="70" width="36" height="12" rx="2" fill="#005EAE"/>
+              <path d="M16 10 L21 17 M80 10 L75 17 M48 4 V11" stroke="#005EAE" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="benefit-card__text">日々の活躍や経験の積み重ねを、会社全体でお祝い。頑張りがしっかり報われます。</p>
+          <ul class="benefit-card__tags">
+            <li>社内表彰制度（表彰金あり）</li>
+            <li>永年勤続功労者休暇制度（表彰金あり）</li>
+          </ul>
+        </li>
+
+        <li class="benefit-card">
+          <div class="benefit-card__head">
+            <h3 class="benefit-card__title">休日はしっかり<br>リフレッシュ</h3>
+            <svg class="benefit-card__illust" aria-hidden="true" viewBox="0 0 96 96">
+              <rect x="12" y="24" width="68" height="46" rx="6" fill="#D6E6F5" stroke="#005EAE" stroke-width="3"/>
+              <path d="M40 37 L58 47 L40 57 Z" fill="#E59A1A"/>
+              <path d="M36 80 H56 M46 70 V80" stroke="#005EAE" stroke-width="3" stroke-linecap="round"/>
+              <path d="M78 6 L74 15 M90 16 L81 20 M68 8 L68 16" stroke="#E59A1A" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="benefit-card__text">映画も旅行も、おトクに楽しめます。</p>
+          <ul class="benefit-card__tags">
+            <li>映画館・レジャー施設の割引</li>
+            <li>全国の宿泊施設を福利厚生価格で利用可能</li>
+          </ul>
+          <p class="benefit-card__big">
+            <span class="benefit-card__big-label">Netflix<br>見放題</span>
+            <span class="benefit-card__big-num">0<small>円</small></span>
+          </p>
+        </li>
+      </ul>
+
+      <div class="benefit-more reveal">
+        <button type="button" class="benefit-more__btn" aria-expanded="false" aria-controls="benefit-more-panel" data-accordion data-label-closed="その他の制度を見る" data-label-open="閉じる">
+          <span>その他の制度を見る</span>
+          <span class="benefit-more__icon" aria-hidden="true"></span>
+        </button>
+        <div class="benefit-more__panel" id="benefit-more-panel" hidden>
+          <ul class="benefit-list">
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 L19 6 V11 C19 16 15.5 19.5 12 21 C8.5 19.5 5 16 5 11 V6 Z M12 9 V15 M9 12 H15"/></svg>各種社会保険完備</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 8 a7 2.5 0 1 0 14 0 a7 2.5 0 1 0 -14 0 M5 8 V16 a7 2.5 0 0 0 14 0 V8 M5 12 a7 2.5 0 0 0 14 0"/></svg>財形貯蓄</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 7 L6 4 H18 L16 7 M7 7 H17 C20 11 21 20 12 20 C3 20 4 11 7 7 Z M10 11 L12 13.5 L14 11 M12 13.5 V17 M10 14.5 H14"/></svg>退職金制度</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7 H20 V18 H4 Z M4 7 L12 13 L20 7"/></svg>慶弔見舞金</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 11 L12 4 L20 11 M6 10 V20 H18 V10 M10 20 V14 H14 V20"/></svg>社宅・社員寮</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 4 L4 7 L6 11 L8 10 V20 H16 V10 L18 11 L20 7 L16 4 C15 6 9 6 8 4 Z"/></svg>作業服貸与</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10 H20 V20 H4 Z M3 7 H21 V10 H3 Z M12 7 V20 M12 7 C10 3 7 4 8 7 M12 7 C14 3 17 4 16 7"/></svg>子育てお祝い制度</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4 a8 8 0 1 0 0.01 0 Z M12 8 V12 L15 14"/></svg>育児・介護の短時間勤務制度</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 16 V12 L6.5 7 H17.5 L20 12 V16 Z M4 12 H20 M7 16 V18 M17 16 V18 M7.5 14 H8.5 M15.5 14 H16.5"/></svg><span>通勤費全額支給<small>（マイカー通勤可）</small></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section numbers" id="numbers" aria-labelledby="numbers-title">
+    <div class="section__inner">
+      <div class="section-head reveal">
+        <h2 class="section-title" id="numbers-title">数字で知る、働く環境</h2>
+        <p class="section-label section-label--outline" aria-hidden="true">DATA</p>
+      </div>
+
+      <ul class="numbers-grid reveal">
+        <li class="num-card">
+          <svg class="num-card__icon" aria-hidden="true" viewBox="0 0 40 40"><rect x="6" y="9" width="28" height="25" rx="3"/><path d="M6 16 H34 M13 5 V12 M27 5 V12"/><path d="M14 24 l4 4 8 -8"/></svg>
+          <p class="num-card__label">年間休日</p>
+          <p class="num-card__value"><span class="num-card__num" data-count="120">120</span><span class="num-card__unit">日</span></p>
+        </li>
+        <li class="num-card">
+          <svg class="num-card__icon" aria-hidden="true" viewBox="0 0 40 40"><circle cx="20" cy="13" r="7"/><path d="M7 35 C7 26 13 22 20 22 C27 22 33 26 33 35"/></svg>
+          <p class="num-card__label">平均年齢</p>
+          <p class="num-card__value"><span class="num-card__num" data-count="35">35</span><span class="num-card__unit">歳</span></p>
+        </li>
+        <li class="num-card">
+          <svg class="num-card__icon" aria-hidden="true" viewBox="0 0 40 40"><circle cx="20" cy="21" r="14"/><path d="M20 12 V21 L26 25 M16 4 H24"/></svg>
+          <p class="num-card__label">月の平均残業時間</p>
+          <p class="num-card__value"><span class="num-card__num" data-count="10">10</span><span class="num-card__unit">時間</span></p>
+        </li>
+        <li class="num-card">
+          <svg class="num-card__icon" aria-hidden="true" viewBox="0 0 40 40"><circle cx="14" cy="13" r="5"/><circle cx="27" cy="13" r="5"/><path d="M4 32 C4 25 8 21 14 21 C18 21 20 23 21 25 M18 32 C18 25 22 21 27 21 C33 21 36 25 36 32"/></svg>
+          <p class="num-card__label">従業員数</p>
+          <p class="num-card__value"><span class="num-card__num" data-count="118">118</span><span class="num-card__unit">人</span></p>
+        </li>
+        <li class="num-card">
+          <svg class="num-card__icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M20 35 V18"/><path d="M20 22 C20 14 14 10 7 10 C7 18 12 22 20 22 Z"/><path d="M20 18 C20 11 25 6 33 6 C33 14 28 18 20 18 Z"/><path d="M11 35 H29"/></svg>
+          <p class="num-card__label">3年以内の定着率</p>
+          <p class="num-card__value"><span class="num-card__num" data-count="89">89</span><span class="num-card__unit">%</span></p>
+        </li>
+        <li class="num-card">
+          <svg class="num-card__icon" aria-hidden="true" viewBox="0 0 40 40"><circle cx="13" cy="11" r="5"/><path d="M6 34 V24 C6 20 9 18 13 18 C17 18 20 20 20 24 V34"/><circle cx="28" cy="11" r="5"/><path d="M21 34 L23 22 C24 19 26 18 28 18 C30 18 32 19 33 22 L35 34 Z"/></svg>
+          <p class="num-card__label">男女比</p>
+          <p class="num-card__value num-card__value--ratio"><span class="num-card__num" data-count="8">8</span><span class="num-card__sep">：</span><span class="num-card__num" data-count="2">2</span></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section visit" id="visit" aria-labelledby="visit-title">
+    <div class="section__inner">
+      <div class="visit-hero reveal">
+        <div class="visit-hero__photos" aria-hidden="true">
+          <span class="visit-hero__photo visit-hero__photo--1"><img src="img/visit-sales.jpg" width="720" height="480" alt="" loading="lazy" decoding="async"></span>
+          <span class="visit-hero__photo visit-hero__photo--2"><img src="img/visit-office.jpg" width="720" height="480" alt="" loading="lazy" decoding="async"></span>
+          <span class="visit-hero__photo visit-hero__photo--3"><img src="img/visit-plant-staff.jpg" width="640" height="480" alt="" loading="lazy" decoding="async"></span>
+          <span class="visit-hero__chip visit-hero__chip--1"></span>
+          <span class="visit-hero__chip visit-hero__chip--2"></span>
+          <span class="visit-hero__chip visit-hero__chip--3"></span>
+          <span class="visit-hero__chip visit-hero__chip--4"></span>
+        </div>
+        <div class="section-head">
+          <h2 class="section-title" id="visit-title">職場見学のご案内</h2>
+          <p class="section-label section-label--outline" aria-hidden="true">VISIT</p>
+        </div>
+        <p class="visit__lead">どんな場所で、どんな人と働くのか。<br>応募の前に、実際の工場を見に来ませんか？</p>
+      </div>
+      <div class="visit-panel reveal">
+        <dl class="visit-info">
+          <div><dt>日程</dt><dd>随時（平日）<br>ご都合に合わせて調整します</dd></div>
+          <div><dt>所要時間</dt><dd>約1〜2時間</dd></div>
+          <div><dt>服装</dt><dd>動きやすい服と、歩きやすい靴でお越しください。ヘルメットはお貸しします。</dd></div>
+        </dl>
+        <div class="visit-apply">
+          <p class="visit-apply__title">見学のお申し込み</p>
+          <p class="visit-apply__text">お電話かフォームから、お気軽にどうぞ。<br>学校の先生を通じてでもかまいません。</p>
+          <div class="visit-apply__actions">
+            <a class="recruit-cta__btn recruit-cta__btn--line visit-apply__tel" href="tel:0428319400"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>0428-31-9400</a>
+            <a class="btn-recruit recruit-cta__btn" href="https://showseki.jp/contact/inquiries-about-recruitment/" target="_blank" rel="noopener">フォームで申し込む<svg class="icon-external" aria-hidden="true" width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5 L11.5 4.5"/><path d="M5.5 4.5 H11.5 V10.5"/></svg><span class="visually-hidden">（会社のホームページが新しいタブで開きます）</span></a>
+          </div>
+          <p class="visit-apply__note">電話受付：平日 9:00〜17:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="recruit-cta" id="recruit" aria-labelledby="recruit-title">
+    <div class="section__inner">
+      <div class="section-head reveal">
+        <h2 class="section-title" id="recruit-title">採用について</h2>
+        <p class="section-label section-label--outline" aria-hidden="true">RECRUIT</p>
+      </div>
+      <p class="recruit-cta__copy reveal">まちの土台を、<br>いっしょにつくろう</p>
+
+      <div class="recruit-cta__actions reveal">
+        <a class="btn-recruit recruit-cta__btn" href="recruit.html">募集要項を見る<svg class="icon-external" aria-hidden="true" width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5 L11.5 4.5"/><path d="M5.5 4.5 H11.5 V10.5"/></svg><span class="visually-hidden">（別ページ）</span></a>
+        <a class="recruit-cta__btn recruit-cta__btn--line recruit-cta__btn--white" href="https://showseki.jp/contact/inquiries-about-recruitment/" target="_blank" rel="noopener">採用に関するお問い合わせ<svg class="icon-external" aria-hidden="true" width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5 L11.5 4.5"/><path d="M5.5 4.5 H11.5 V10.5"/></svg><span class="visually-hidden">（会社のホームページが新しいタブで開きます）</span></a>
+      </div>
+    </div>
+    <div class="recruit-cta__town" aria-hidden="true">
+      <img class="recruit-cta__town-img" src="assets/recruit-town.svg" width="1600" height="400" alt="" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <a class="footer__brand" href="#top">
+      <img class="footer__mark" src="assets/logo-mark.png" width="120" height="120" alt="">
+      <span class="footer__name">株式会社昭和石材工業所</span>
+    </a>
+    <p class="footer__copy"><small>&copy; Showa Sekizai Kogyosho</small></p>
+  </div>
+</footer>
+
+<dialog class="modal" id="gouzai-modal" aria-labelledby="gouzai-modal-title">
+  <div class="modal__panel">
+    <button type="button" class="modal__close" data-modal-close aria-label="閉じる">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>
+    </button>
+    <h2 class="modal__title" id="gouzai-modal-title">合材ってなに？</h2>
+    <img class="modal__img" src="img/gouzai-sample.jpg" width="433" height="454" alt="円柱の形に固めた合材の見本。黒いアスファルトの中に、灰色の石の粒がぎっしり詰まっている" loading="lazy">
+    <p class="modal__text">砕石と砂を、黒くてねばりのあるアスファルトでつなぎ合わせたもの。雨水をしみこませて水たまりをできにくくする道路など、使う場所に合わせていろいろな種類があります。</p>
+  </div>
+</dialog>
+
+</body>
+</html>
